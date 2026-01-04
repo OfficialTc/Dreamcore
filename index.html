@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dreamcore website</title>
+</head>
+<body>
+<style>
+body {
+font-family: Arial, Helvetica, sans-serif;                                                                                                                                                      
+font-weight: bold;
+font-size: 30px;
+ cursor: url("cursorDc.png"), auto;
+ color: black;
+}
+button {
+width: 120px;
+height: 40px;
+background-image: url("dreamcore.jpg");
+position: relative;
+align-items: center;
+border: none;
+border-radius: 8px;
+cursor: url("pointerDc.png"), pointer;
+padding: 12px;
+gap: 12px;
+color: white;
+background-size: cover;
+}
+button::before {
+content: '';
+position: absolute;
+inset: 0;
+left: -4px;
+top: -1px;
+margin: auto;
+width: 128px;
+height: 48px;
+border-radius: 10px;
+background: rgb(181, 181, 181);
+z-index: -10;
+pointer-events: none;
+transition: all 0.6 cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+button::after {
+content: "";
+z-index: -1;
+position: absolute;
+inset: 0;
+background:  rgb(181, 181, 181);
+  transform: translate3d(0, 0, 0) scale(0.95);
+  filter: blur(20px);
+}
+button:hover::after {
+filter: blur(30px);
+}
+button:hover::before {
+scale: 0.7;
+}
+h1 {
+font-size: 52px;
+font-weight: bold;
+}
+.title {
+font-size: 72px;
+font-weight: bold;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+text-align: center;
+text-shadow: 8px 8px 4px rgb(85, 85, 85, 0.5);
+}
+html {
+scroll-behavior: smooth;
+}
+hr {
+border-radius: 8px;
+}
+h1 {
+font-size: 52px;
+font-weight: bold;
+text-shadow: 8px 8px 4px rgb(85, 85, 85, 0.5);
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+h2 {
+font-size: 48px;
+text-shadow: 8px 8px 4px rgb(85, 85, 85, 0.5);
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+h3 {
+font-size: 42px;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.special-summary {
+font-size: 48px;
+text-shadow: 8px 8px 4px rgb(85, 85, 85, 0.5);
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+summary {
+font-size: 52px;
+text-shadow: 8px 8px 4px rgb(85, 85, 85, 0.5) ;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+cursor: url("pointerDc.png"), pointer;
+}
+a {
+color: white;
+cursor: url("pointerDc.png"), pointer;
+}
+a, nav {
+cursor: url("pointerDc.png") ,pointer;
+}
+nav {
+color: black;
+}
+nav li {
+color: black;
+}
+nav ul li {
+color: black;
+}
+nav ul li a {
+color: black;
+}
+</style>
+<nav>
+<ul>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#More webs">More webs</a></li>
+</ul>
+</nav>
+<hr>
+<div class="title">WELCOME TO THE DREAMCORE</div>
+<hr>
+<section id="introduction">
+<details>
+<summary>WHAT IS THE DREAMCORE?</summary>
+<p>Dreamcore is an internet trend that relates <br>to nostalgia and dreams, expressed <br>through images, sounds,</br> and videos, using elements associated with dreams and fantasies,</br> along with various characters.  It features unusual objects like mushrooms and clouds. Looking at dreamcore, or rarecore, images might remind you of the Backrooms. The imagery is often quite strange, and dreamcore, along with rarecore, is one of the most popular "cores."  Viewing these types of images can give you a feeling of unreality, as if everything is a dream.</p>
+</details>
+</section>
+<section id="More webs">
+<h1> More webs</h1>
+<p>Need more webs? don't worry! I'm working on more webs like a web abut internet aesthetics and more things :D!</p>
+</section>
+<section id="Contact">
+<h1>Need something? contact us!</h1>
+<button><a href="https://mail.google.com/mail/u/0/#inbox?compose=CllgCHrgClgsFjMrJMJDzLkCWHcHsKGpHKNDwGLsdWWsGzvNJwJdRRFnxlSmRLQvgZpjPlPFlxV">Contact us</a></button>
+</section>
+<script src="dreamcore.js"></script>
+</body>
+</html>
